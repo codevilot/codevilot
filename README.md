@@ -14,4 +14,4 @@
 - How to reach me
   - [Linkedin](https://www.linkedin.com/in/codevilot/)
   - [Instagram](https://www.instagram.com/heon.th/)
-  - [Tistory](https://codevil.tistory.com/)
+  - [Blog](https://codevilot.github.io/blog/)
