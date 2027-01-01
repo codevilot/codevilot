@@ -1,7 +1,5 @@
 - My personal repository
   - [Notion Prettier](https://github.com/codevilot/Notion-Prettier)
-  - [create-convention](https://github.com/codevilot/create-convention)
-  - [install-code](https://github.com/codevilot/install-code)
   - [Augmented Device](https://github.com/codevilot/augmentedDevice)
   - [env state](https://github.com/codevilot/env-state)
   - [LeRobot Viewer](https://github.com/codevilot/vscode-lerobot-viewer)
